@@ -1,0 +1,33 @@
+html,
+body,
+#root {
+
+  margin:0;
+  height:100%;
+
+}
+
+
+body {
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+}
+
+
+.app {
+
+  height:100%;
+  padding:20px;
+
+}
+
+
+.gantt-container {
+
+  height:700px;
+
+}
