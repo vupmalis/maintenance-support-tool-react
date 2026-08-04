@@ -1,0 +1,203 @@
+{
+  "id": "4",
+  "name": "Garage",
+  "type": "locations",
+  "startDate": null,
+  "endDate": null,
+  "childrens": {
+    "automations": [
+      {
+        "id": "4",
+        "name": "Garage Security",
+        "type": "automations",
+        "startDate": null,
+        "endDate": null,
+        "childrens": {}
+      }
+    ],
+    "devices": [
+      {
+        "id": "21",
+        "name": "Garage Motion Sensor",
+        "type": "devices",
+        "startDate": 1779106791717,
+        "endDate": null,
+        "childrens": {
+          "events": [
+            {
+              "id": "101",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780206588279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "102",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780211988279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "103",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780217388279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "104",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780222788279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "105",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780228188279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "226",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780206641960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "227",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780212041960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "228",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780217441960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "229",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780222841960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "230",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780228241960,
+              "endDate": null,
+              "childrens": {}
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "name": "Garage Smart Lock",
+        "type": "devices",
+        "startDate": 1779106791717,
+        "endDate": null,
+        "childrens": {
+          "events": [
+            {
+              "id": "106",
+              "name": "UNLOCKED",
+              "type": "events",
+              "startDate": 1780156188279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "107",
+              "name": "LOCKED",
+              "type": "events",
+              "startDate": 1780174188279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "108",
+              "name": "UNLOCKED",
+              "type": "events",
+              "startDate": 1780192188279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "109",
+              "name": "LOCKED",
+              "type": "events",
+              "startDate": 1780210188279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "110",
+              "name": "UNLOCKED",
+              "type": "events",
+              "startDate": 1780228188279,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "231",
+              "name": "UNLOCKED",
+              "type": "events",
+              "startDate": 1780156241960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "232",
+              "name": "LOCKED",
+              "type": "events",
+              "startDate": 1780174241960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "233",
+              "name": "UNLOCKED",
+              "type": "events",
+              "startDate": 1780192241960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "234",
+              "name": "LOCKED",
+              "type": "events",
+              "startDate": 1780210241960,
+              "endDate": null,
+              "childrens": {}
+            },
+            {
+              "id": "235",
+              "name": "UNLOCKED",
+              "type": "events",
+              "startDate": 1780228241960,
+              "endDate": null,
+              "childrens": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
