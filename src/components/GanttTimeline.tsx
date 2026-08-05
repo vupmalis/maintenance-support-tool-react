@@ -37,9 +37,9 @@ function convertToGantt(root: TimelineNode): GanttData {
     // create parent-child link
     if (parentId) {
       links.push({
-        id: `${parentId}-${node.id}`,
+        id: `${parentId}-${taskGanttId}`,
         source: parentId,
-        target: node.id,
+        target: taskGanttId,
         type: "e2s",
       });
     }
@@ -93,7 +93,7 @@ export default function GanttTimeline() {
   return (
     <Willow>
       <Gantt tasks={businessEntities?.tasks} links={businessEntities?.links} />
-      <p>{JSON.stringify(businessEntities?.tasks, null, 2)}</p>
+      {/*   <p>{JSON.stringify(businessEntities?.tasks, null, 2)}</p> */}
     </Willow>
   );
 }

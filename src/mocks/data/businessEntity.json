@@ -1,14 +1,14 @@
 {
-  "id": "4",
-  "name": "Garage",
+  "id": "8",
+  "name": "Kitchen",
   "type": "locations",
   "startDate": null,
   "endDate": null,
   "childrens": {
     "automations": [
       {
-        "id": "4",
-        "name": "Garage Security",
+        "id": "1",
+        "name": "Kitchen Motion Light",
         "type": "automations",
         "startDate": null,
         "endDate": null,
@@ -17,182 +17,455 @@
     ],
     "devices": [
       {
-        "id": "21",
-        "name": "Garage Motion Sensor",
+        "id": "1",
+        "name": "Kitchen Temp Sensor",
         "type": "devices",
         "startDate": 1779106791717,
         "endDate": null,
         "childrens": {
           "events": [
             {
-              "id": "101",
-              "name": "MOTION_DETECTED",
+              "id": "1",
+              "name": "TEMPERATURE_READING",
+              "type": "events",
+              "startDate": 1780199388279,
+              "endDate": 1780199388279,
+              "childrens": {}
+            },
+            {
+              "id": "2",
+              "name": "TEMPERATURE_READING",
               "type": "events",
               "startDate": 1780206588279,
-              "endDate": null,
+              "endDate": 1780206588279,
               "childrens": {}
             },
             {
-              "id": "102",
-              "name": "MOTION_CLEARED",
+              "id": "3",
+              "name": "TEMPERATURE_READING",
               "type": "events",
-              "startDate": 1780211988279,
-              "endDate": null,
+              "startDate": 1780213788279,
+              "endDate": 1780213788279,
               "childrens": {}
             },
             {
-              "id": "103",
-              "name": "MOTION_DETECTED",
+              "id": "4",
+              "name": "TEMPERATURE_READING",
               "type": "events",
-              "startDate": 1780217388279,
-              "endDate": null,
+              "startDate": 1780220988279,
+              "endDate": 1780220988279,
               "childrens": {}
             },
             {
-              "id": "104",
-              "name": "MOTION_CLEARED",
-              "type": "events",
-              "startDate": 1780222788279,
-              "endDate": null,
-              "childrens": {}
-            },
-            {
-              "id": "105",
-              "name": "MOTION_DETECTED",
+              "id": "5",
+              "name": "TEMPERATURE_READING",
               "type": "events",
               "startDate": 1780228188279,
-              "endDate": null,
+              "endDate": 1780228188279,
               "childrens": {}
             },
             {
-              "id": "226",
-              "name": "MOTION_DETECTED",
+              "id": "126",
+              "name": "TEMPERATURE_READING",
+              "type": "events",
+              "startDate": 1780199441960,
+              "endDate": 1780199441960,
+              "childrens": {}
+            },
+            {
+              "id": "127",
+              "name": "TEMPERATURE_READING",
               "type": "events",
               "startDate": 1780206641960,
-              "endDate": null,
+              "endDate": 1780206641960,
               "childrens": {}
             },
             {
-              "id": "227",
-              "name": "MOTION_CLEARED",
+              "id": "128",
+              "name": "TEMPERATURE_READING",
               "type": "events",
-              "startDate": 1780212041960,
-              "endDate": null,
+              "startDate": 1780213841960,
+              "endDate": 1780213841960,
               "childrens": {}
             },
             {
-              "id": "228",
-              "name": "MOTION_DETECTED",
+              "id": "129",
+              "name": "TEMPERATURE_READING",
               "type": "events",
-              "startDate": 1780217441960,
-              "endDate": null,
+              "startDate": 1780221041960,
+              "endDate": 1780221041960,
               "childrens": {}
             },
             {
-              "id": "229",
-              "name": "MOTION_CLEARED",
-              "type": "events",
-              "startDate": 1780222841960,
-              "endDate": null,
-              "childrens": {}
-            },
-            {
-              "id": "230",
-              "name": "MOTION_DETECTED",
+              "id": "130",
+              "name": "TEMPERATURE_READING",
               "type": "events",
               "startDate": 1780228241960,
-              "endDate": null,
+              "endDate": 1780228241960,
               "childrens": {}
             }
           ]
         }
       },
       {
-        "id": "22",
-        "name": "Garage Smart Lock",
+        "id": "2",
+        "name": "Kitchen Humidity Sensor",
         "type": "devices",
         "startDate": 1779106791717,
         "endDate": null,
         "childrens": {
           "events": [
             {
-              "id": "106",
-              "name": "UNLOCKED",
+              "id": "6",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780156188279,
-              "endDate": null,
+              "startDate": 1780199388279,
+              "endDate": 1780199388279,
               "childrens": {}
             },
             {
-              "id": "107",
-              "name": "LOCKED",
+              "id": "7",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780174188279,
-              "endDate": null,
+              "startDate": 1780206588279,
+              "endDate": 1780206588279,
               "childrens": {}
             },
             {
-              "id": "108",
-              "name": "UNLOCKED",
+              "id": "8",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780192188279,
-              "endDate": null,
+              "startDate": 1780213788279,
+              "endDate": 1780213788279,
               "childrens": {}
             },
             {
-              "id": "109",
-              "name": "LOCKED",
+              "id": "9",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780210188279,
-              "endDate": null,
+              "startDate": 1780220988279,
+              "endDate": 1780220988279,
               "childrens": {}
             },
             {
-              "id": "110",
-              "name": "UNLOCKED",
+              "id": "10",
+              "name": "HUMIDITY_READING",
               "type": "events",
               "startDate": 1780228188279,
-              "endDate": null,
+              "endDate": 1780228188279,
               "childrens": {}
             },
             {
-              "id": "231",
-              "name": "UNLOCKED",
+              "id": "131",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780156241960,
-              "endDate": null,
+              "startDate": 1780199441960,
+              "endDate": 1780199441960,
               "childrens": {}
             },
             {
-              "id": "232",
-              "name": "LOCKED",
+              "id": "132",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780174241960,
-              "endDate": null,
+              "startDate": 1780206641960,
+              "endDate": 1780206641960,
               "childrens": {}
             },
             {
-              "id": "233",
-              "name": "UNLOCKED",
+              "id": "133",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780192241960,
-              "endDate": null,
+              "startDate": 1780213841960,
+              "endDate": 1780213841960,
               "childrens": {}
             },
             {
-              "id": "234",
-              "name": "LOCKED",
+              "id": "134",
+              "name": "HUMIDITY_READING",
               "type": "events",
-              "startDate": 1780210241960,
-              "endDate": null,
+              "startDate": 1780221041960,
+              "endDate": 1780221041960,
               "childrens": {}
             },
             {
-              "id": "235",
-              "name": "UNLOCKED",
+              "id": "135",
+              "name": "HUMIDITY_READING",
               "type": "events",
               "startDate": 1780228241960,
-              "endDate": null,
+              "endDate": 1780228241960,
+              "childrens": {}
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "name": "Kitchen Light 1",
+        "type": "devices",
+        "startDate": 1779106791717,
+        "endDate": null,
+        "childrens": {
+          "events": [
+            {
+              "id": "11",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780184988279,
+              "endDate": 1780184988279,
+              "childrens": {}
+            },
+            {
+              "id": "12",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780195788279,
+              "endDate": 1780195788279,
+              "childrens": {}
+            },
+            {
+              "id": "13",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780206588279,
+              "endDate": 1780206588279,
+              "childrens": {}
+            },
+            {
+              "id": "14",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780217388279,
+              "endDate": 1780217388279,
+              "childrens": {}
+            },
+            {
+              "id": "15",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780228188279,
+              "endDate": 1780228188279,
+              "childrens": {}
+            },
+            {
+              "id": "136",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780185041960,
+              "endDate": 1780185041960,
+              "childrens": {}
+            },
+            {
+              "id": "137",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780195841960,
+              "endDate": 1780195841960,
+              "childrens": {}
+            },
+            {
+              "id": "138",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780206641960,
+              "endDate": 1780206641960,
+              "childrens": {}
+            },
+            {
+              "id": "139",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780217441960,
+              "endDate": 1780217441960,
+              "childrens": {}
+            },
+            {
+              "id": "140",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780228241960,
+              "endDate": 1780228241960,
+              "childrens": {}
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "name": "Kitchen Light 2",
+        "type": "devices",
+        "startDate": 1779106791717,
+        "endDate": null,
+        "childrens": {
+          "events": [
+            {
+              "id": "16",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780184988279,
+              "endDate": 1780184988279,
+              "childrens": {}
+            },
+            {
+              "id": "17",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780195788279,
+              "endDate": 1780195788279,
+              "childrens": {}
+            },
+            {
+              "id": "18",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780206588279,
+              "endDate": 1780206588279,
+              "childrens": {}
+            },
+            {
+              "id": "19",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780217388279,
+              "endDate": 1780217388279,
+              "childrens": {}
+            },
+            {
+              "id": "20",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780228188279,
+              "endDate": 1780228188279,
+              "childrens": {}
+            },
+            {
+              "id": "141",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780185041960,
+              "endDate": 1780185041960,
+              "childrens": {}
+            },
+            {
+              "id": "142",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780195841960,
+              "endDate": 1780195841960,
+              "childrens": {}
+            },
+            {
+              "id": "143",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780206641960,
+              "endDate": 1780206641960,
+              "childrens": {}
+            },
+            {
+              "id": "144",
+              "name": "LIGHT_OFF",
+              "type": "events",
+              "startDate": 1780217441960,
+              "endDate": 1780217441960,
+              "childrens": {}
+            },
+            {
+              "id": "145",
+              "name": "LIGHT_ON",
+              "type": "events",
+              "startDate": 1780228241960,
+              "endDate": 1780228241960,
+              "childrens": {}
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "name": "Kitchen Motion Sensor",
+        "type": "devices",
+        "startDate": 1779106791717,
+        "endDate": null,
+        "childrens": {
+          "events": [
+            {
+              "id": "21",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780206588279,
+              "endDate": 1780206588279,
+              "childrens": {}
+            },
+            {
+              "id": "22",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780211988279,
+              "endDate": 1780211988279,
+              "childrens": {}
+            },
+            {
+              "id": "23",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780217388279,
+              "endDate": 1780217388279,
+              "childrens": {}
+            },
+            {
+              "id": "24",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780222788279,
+              "endDate": 1780222788279,
+              "childrens": {}
+            },
+            {
+              "id": "25",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780228188279,
+              "endDate": 1780228188279,
+              "childrens": {}
+            },
+            {
+              "id": "146",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780206641960,
+              "endDate": 1780206641960,
+              "childrens": {}
+            },
+            {
+              "id": "147",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780212041960,
+              "endDate": 1780212041960,
+              "childrens": {}
+            },
+            {
+              "id": "148",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780217441960,
+              "endDate": 1780217441960,
+              "childrens": {}
+            },
+            {
+              "id": "149",
+              "name": "MOTION_CLEARED",
+              "type": "events",
+              "startDate": 1780222841960,
+              "endDate": 1780222841960,
+              "childrens": {}
+            },
+            {
+              "id": "150",
+              "name": "MOTION_DETECTED",
+              "type": "events",
+              "startDate": 1780228241960,
+              "endDate": 1780228241960,
               "childrens": {}
             }
           ]
