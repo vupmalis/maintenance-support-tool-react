@@ -13,20 +13,22 @@ function convertToGantt(root: TimelineNode): GanttData {
   const links: ILink[] = [];
 
   function processNode(node: TimelineNode, parentId?: string) {
+    const taskGanttId = `${node.type}:${node.id}`;
+
+    const start = node.startDate ? new Date(node.startDate) : new Date();
+    const endDate = node.endDate ? new Date(node.endDate) : new Date();
+
+    const duration = Math.max(
+      1,
+      Math.ceil((endDate.getTime() - start.getTime()) / (1000 * 60 * 60 * 24)),
+    );
+
     const task: ITask = {
-      id: `${parentId ? parentId + "-" : ""}${node.id}`,
+      id: taskGanttId,
       text: node.name,
-
-      start: node.startDate ? new Date(node.startDate) : new Date(),
-      duration:
-        node.endDate && node.startDate
-          ? (node.endDate - node.startDate) / (1000 * 60 * 60 * 24) // duration in days
-          : 1, // default duration if endDate is not provided
-
-      end: node.endDate
-        ? new Date(node.endDate)
-        : new Date(node.startDate ?? Date.now()),
-
+      start: start,
+      duration: duration,
+      end: endDate,
       parent: parentId,
     };
 
@@ -45,7 +47,7 @@ function convertToGantt(root: TimelineNode): GanttData {
     // process children
     Object.values(node.childrens ?? {})
       .flat()
-      .forEach((child) => processNode(child, node.id));
+      .forEach((child) => processNode(child, taskGanttId));
   }
 
   processNode(root);
@@ -91,7 +93,7 @@ export default function GanttTimeline() {
   return (
     <Willow>
       <Gantt tasks={businessEntities?.tasks} links={businessEntities?.links} />
-      {/* <p>{JSON.stringify(businessEntities, null, 2)}</p> */}
+      <p>{JSON.stringify(businessEntities?.tasks, null, 2)}</p>
     </Willow>
   );
 }
