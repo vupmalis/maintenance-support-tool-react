@@ -3,7 +3,7 @@ import { DataSet } from "vis-data";
 import { Timeline, type DataItem } from "vis-timeline";
 import "vis-timeline/styles/vis-timeline-graph2d.css";
 import type { VisTimeLineDataSet } from "./Types";
-import { convertToVisTimeline } from "./VisTimelineConverter";
+//import { convertToVisTimeline } from "./VisTimelineConverter";
 
 export default function VisTimeline() {
   const [businessEntities, setBusinessEntities] = useState<VisTimeLineDataSet>({
@@ -14,15 +14,16 @@ export default function VisTimeline() {
   const [selectedItem, setSelectedItem] = useState<DataItem | null>(null);
 
   useEffect(() => {
-    fetch("/api/businessentities")
+    fetch("/api/timeline")
       .then((r) => r.json())
       .then((data) => {
-        console.log("Fetched business entities:", JSON.stringify(data));
-        console.log(
-          "Converted entities:",
-          JSON.stringify(convertToVisTimeline(data)),
-        );
-        setBusinessEntities(convertToVisTimeline(data));
+        console.log("Fetched timeline data:", JSON.stringify(data));
+        //console.log( "Converted entities:",          JSON.stringify(convertToVisTimeline(data)),        );
+        //setBusinessEntities(convertToVisTimeline(data));
+        setBusinessEntities({
+          groups: new DataSet(data.groups),
+          items: new DataSet(data.items),
+        });
       });
   }, []);
 
