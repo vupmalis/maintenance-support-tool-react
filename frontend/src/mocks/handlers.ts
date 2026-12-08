@@ -1,11 +1,11 @@
 import { http, HttpResponse } from "msw";
-import businessEntities from "./data/businessEntity.json";
+import timeLineData from "./data/timeLine.json";
 
 export const handlers = [
-    http.get("/api/businessentities", () => {
+    http.get("/api/timeline", () => {
 
-        console.log("MSW: /api/businessentities called");
+        console.log("MSW: /api/timeline called");
 
-        return HttpResponse.json(businessEntities);
+        return HttpResponse.json(timeLineData);
     }),
 ]; 
